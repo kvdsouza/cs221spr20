@@ -19,6 +19,7 @@
   </component>
   <component name="JupyterTrust" id="4dbb35fb-2875-4d70-b366-618e3452b6a6">
     <option name="files">
+      <option value="baseline\Feature vectors.ipynb" />
       <option value="baseline\base-line.ipynb" />
     </option>
   </component>
@@ -44,7 +45,7 @@
       <option name="number" value="Default" />
       <option name="presentableId" value="Default" />
       <updated>1590109753737</updated>
-      <workItem from="1590109764853" duration="650000" />
+      <workItem from="1590109764853" duration="1866000" />
     </task>
     <servers />
   </component>
